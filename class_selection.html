@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Class</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <div class="container">
+        <h2>Select Your Class</h2>
+        
+        <div id="trainDetails" class="form-group" style="background: #eee; padding: 15px; border-radius: 4px;">
+            <p>Loading train details...</p>
+        </div>
+
+        <form id="classForm">
+            <div class="form-group">
+                <label>Please choose a class:</label>
+                
+                <div class="class-option" style="border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; border-radius: 4px;">
+                    <input type="radio" id="ac" name="trainClass" value="AC" data-price="2500" required>
+                    <label for="ac"><strong>AC Class</strong> (₹2500)</label>
+                </div>
+                
+                <div class="class-option" style="border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; border-radius: 4px;">
+                    <input type="radio" id="sleeper" name="trainClass" value="Sleeper" data-price="1200">
+                    <label for="sleeper"><strong>Sleeper Class</strong> (₹1200)</label>
+                </div>
+                
+                <div class="class-option" style="border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; border-radius: 4px;">
+                    <input type="radio" id="general" name="trainClass" value="General" data-price="500">
+                    <label for="general"><strong>General Class</strong> (₹500)</label>
+                </div>
+            </div>
+            
+            <button type="submit">Next: View Ticket</button>
+        </form>
+    </div>
+
+    <script src="class.js"></script>
+</body>
+</html>
